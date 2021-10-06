@@ -1,0 +1,148 @@
+Week 05 - Journal 05
+
+Complete CompTIA A+ Guide to Hardware and Software (7th Edition): Chapter 12: Computer Design and Troubleshooting Review
+
+Design Overview
+	It’s important to know how to build a computer because it’s essential to know how each aspect of a computer interacts with each other. Additionally, it’s important to know which component of a computer works best for the system. It gives you the understanding and ability to name, interact and fix any aspect of a computer if it may be broken or not working.
+
+Computer System Design
+	Depending on the Computer User, different computer systems might be used. What the user plans to do with the computer dictates the components and peripherals needed. A good place to start is determining what purpose each part serves in the system.
+        - CAD/CAM and Graphics Design Workstations
+			Computer-Aided Design (CAD) and Computer-Aided Manufacturing (CAM) systems are used by engineers or design engineers to create things. Graphic design personnel also have a similar system. A graphics/CAD/CAM design workstation need the following key components:
+                * Powerful multi-core processor(s)
+                * Maximum System RAM
+                * High-end video card(s) with maximum video RAM and Graphics Processing Unit (GPU)
+                * Large display or dual displays
+                * Large-capacity hard drive(s) and an SSD
+                * Possible peripherals: digital tablets, scanners plotters & 3D printers
+                * Quality mouse or input device
+
+        - Gaming PCs
+			Typically, gamers build their own PCs, making all aspects of it personally attributed to their needs. Though some computer manufactures do make gaming PCs. Gaming PCs typically have these key components:
+                *  Powerful multi-core processor(s)
+                * High-end video cards (with max video RAM and specialized GPU)
+                * High-definition sounds card and speakers
+                * High-end system cooling
+                * Large amounts of RAM
+                * Large display or dual displays
+                * Quality mouse
+                * Gaming console (depends/possible)
+                * Headphones with mic
+                * Possible 3D glasses (if supported by video card and monitor)
+
+        - Audio/Video Editing Workstations
+			These work stations are normally used to manipulate sounds (shorten, add, overlay, etc.) or video. These systems require a lot of hard drive space and RAM. The most common configurations for these systems are:
+                * Specialized video card with max video RAM and GPU
+                * Specialized audio card and speakers
+                * Very fast and large-capacity hard drive
+                * Dual monitors
+                * Powerful multi-core processor(s)
+                * Large amount of system RAM
+                * Quality mouse
+                * Digital tablet or scanner (possible/depends)
+
+        - Virtualization Workstations
+			These workstations can be broken up two different ways: 
+				1. A workstations that has at least one operating system, with its own virtual machine that’s separate from the host operating system.
+				2. A workstation that uses hardware and software virtualization techniques to provide the user with a controlled work environment.
+			Each of the workstations require different sets of hardware and software. Though, these two have some necessary components in common:
+                * Max CPU cores
+                * Max RAM
+                * Multiple, fast, large-capacity hard drives
+                * Possible SSDs
+                * Possible Network-Attached Storage (NAS) for increased storage space that can be shared with other devices
+
+        - Thin Client Workstations
+			Not as gaudy as the previous workstations, client workstations is just a desktop or laptop that just has a display, house, keyboard, and network connectivity that runs applications from a server. Typically less expressive than a normal workstation. Storage tends to be cloud-based or remote storage media. In order to provide a controlled environment, the hardware and software are virtualized. Characteristics include:
+                * Meets minimum requirement for selected operating system
+                * 1Gb/s preferred network connectivity
+                * Basic Applications
+                * Optional display privacy screen
+
+        - Thick Client Workstations
+			In contrast to Thin Client Workstations, a thick client computer is the most common type of desktop or laptop in a work environment. Applications are installed and documents are commonly stored on the local hard drive. Note: An all-in-all computer could be considered a thick client. Most small business work environments have thick client workstations. A standard thick client computer have the following characteristics:
+                * Meets recommended hardware requirements for selected operating system
+                * Meets recommended hardware and software requirements for running desktop applications
+                * Optional display privacy screen
+                * Optional dual display
+
+        - Home Theater PCs
+			A Home Theater PC (HTPC) is a computer system located near to and part of a home theater. With that said: HTPC’s have an output video more suited for a TV than a computer display (though, HTMI’s is more considered the standard port on a TV today) They also typically have a programmable remote control to control home theater components. Some other components include the following:
+                * Surround-sound audio ports
+                * HDMI video output
+                * TV turner card or cable card to receive pay channels
+                * Audio/video hard drive (AV hard drive or AVHD) that is quiet
+                * Media player to stream entertainment, watch videos and view photos or listen to music
+                * Possible wireless connectively
+                * Digital video recorder (DVR) record TV shows, transfer data from a camera or store movies
+                * May have a Linux-based operating system
+                * Optional gaming device
+
+        - Home Servers
+			Mostly used to store data, function as a web server, printer server or file server, control media streaming, be accessible from outside the home, control devices and manage backups of other computers. Typical components are:
+                * Multiple hard drives in a RAID array configuration
+                * 1Gb/s (1000Mb/s) NIC
+                * Medium to large case
+                * Multiple processors or multiple cores in the processor
+                * LOTS of RAM
+                * Server applications including media streaming, file sharing and print sharing
+                * Possible NAS
+                * Possible KVM switch
+
+        - Industrial Computers
+			Used specially for an industry position. Some things to consider for industrial computers:
+                * Meets recommended hardware requirements based on applications installed
+                * Optional enclosure for wet, dry or outdoor environments
+                * Optional enclosure for a laptop’s external keyboard and mouse for unsecured or outdoor environments
+                * Optional LCD enclosure for harsh, outdoor, public, high-traffic or industrial environments
+                * Optional privacy display screen
+                * Case with air filters that may be removable for cleaning
+
+        - Mobile Computers
+			For someone who travels as a part of their job, it also needs special design considerations. Considerations for an ‘on-the-road’ computer design include the following:
+                * Laptop, ultrabook or tablet
+                * Sufficient RAM
+                * Might need mobile broadband connectivity
+                * Possible SSD (if jarring or dropping due to handling is a concern or if high speed is needed)
+                * Compatible smartphone
+                * Possible projector
+                * Possible thermal printer for sales-oriented tasks
+                * Possible portable speakers and headphones with noise cancellation
+
+	When planning to design an entire computer, looking at what the user specifically needs is important. Keep in mind there are many ways to be environmentally green. It all depends on what you are looking for in a system
+
+Motherboard and Associated Component Design
+	The motherboard, chipset and CPU all work closely together in the system, so it’s important that they should be designed in conjunction with one another. 
+	When comparing processors, you also may have to consider the nanotechnology used. Typically processor tech length is measured in nanometers (0.000000001 or 1 x 10^-9). 
+	Memory ties into processor tech because the type of motherboard/chipset you have will dictate the type of memory supported, the max amount of memory and the max memory speed that can be used.
+	When dealing with a motherboard, it might be beneficial to think of the following: 
+        * Motherboard form factor
+        * Chipset
+        * Whether the CPU is included or needs to be purchased separately
+        * CPU size
+        *  Motherboard socket size
+        * Nanotechnology used with the processor and/or chipset (14nm, 22nm, 32nm, 45nm and so on)
+        * CPU cooling
+        * RAM
+        * Number and type of input/output (I/O) ports
+        * Traditional BIOS or UEFI (replacement for traditional BIOS
+
+Storage Subsystem Design
+	The storage subsystem consists of magnetic or flash tech for internal or external hard drives, flash storage (including SSDs) or optical drives.
+	When considering adding, replacing or building a storage subsystem, take into account the customer needs, how long the customer plans on storing the data and how long they think the storage system will be used before being upgraded/replaced.
+
+Troubleshooting Overview
+	In order to maintain devices and fix any issues that might come up in the system. It’s important to maintain a proper attitude when preparing to look into the issue or resolve the issue. It’s important to be quick and efficient. Simple steps to troubleshooting are:
+        1. Identify the problem
+        2. Establish a theory of probable cause (question the obvious)
+        3. Test the theory to determine the cause
+        4. Establish a plan of action to resolve the problem and implement the solution
+        5. Verify full system functionality and, if applicable, implement preventive measures
+        6. Document findings, actions and outcomes
+
+Guiding Questions
+Based on the chapter, what are the three most important components to think about if you were building a computer for yourself? How about if you were building a computer for another family member?
+	It’s important to consider what type of storage space you want in a system, the amount of RAM you might want and what kind of set up you want for your system.
+
+Think back to the last time you had to troubleshoot a problem with your computer. What steps did you follow? Did you follow a different set of steps than the book recommends, and if so, do you think the following the book’s steps would have worked out better or worse?
+	Most of the time, I usually turn the system off and back on and most of the time it does work. However, if it doesn’t work, I tend to Google the issue and it usually does have the answer for me there. Though, the troubleshooting steps mentioned in this chapter, I believe, will be beneficial when solving a system based issue.
