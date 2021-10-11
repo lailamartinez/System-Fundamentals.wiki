@@ -1,0 +1,117 @@
+Week 06 - Journal 06
+
+System Utilities Handout
+	Introduction
+		A type of system software that allows the user to perform maintenance tasks, usually related to maintaining and managing a computer system, its devices or its programs. Most operating systems include built-in utility programs.
+		Functions provided by the utility programs include:
+            * Managing Files
+            * Searching for Files
+            * Viewing Images
+            * Uninstalling Programs
+            * Cleaning up Disks
+            * Defragmenting Disks
+            * Backing up Files and Disks
+            * Setting up Screen Savors
+            * Securing a Computer from Unauthorized Access
+            * Protecting against Viruses
+            * Removing Spyware and Adware
+            * Filtering Internet Content
+            * Compressing Files
+            * Playing Media Files
+            * Burning Optical Disks
+            * Maintaining a Personal Computer
+
+	File Manager
+		Performs functions related to file management. Some examples include:
+            * Displaying a list of files on a storage medium
+            * Organizing files in folders
+            * Copying, renaming, deleting, moving and sorting files/folders
+            * Creating shortcuts
+		Most Operating Systems have a file manager. Windows, for example has three, called Explorers: Documents Explorer, Pictures Explore and Music Explorer.
+
+	Search Utility
+		Attempts to locate a file file on your computer based on the criteria you specify. That could include:
+            * Word or words contained in the file
+            * Date the file was created or modified
+            * Size of the file
+            * Location of the file
+            * File name, author/artist
+		Search Utilities can look through documents, photos, music and other files on your computer and/or the Internet, combining search results in a single location.
+
+	Image Viewer
+		Allows the user to display, copy and print the contents of a graphics file (a photo for ex.) With Image Viewer, users can see images without having to open the file or an image-editing program. Most operating systems have an image viewer. Windows image viewer is called: Windows Photo Gallery (also allows you to manage and edit photos).
+
+	Disk Cleanup
+		Removes unnecessary files. Examples of unnecessary files include:
+            * Downloaded Program Files
+            * Temporary Internet Files
+            * Deleted Files
+            * Unused Program Files
+		
+	Uninstaller
+		Removes a program plus any associated entries in the system files. When you install a program, the operating system records the information it uses to run the software in the system files. The uninstaller deletes files and folders from the hard disk, additionally removing program entries from the system files. Most operating systems usually provide uninstaller.
+
+	Disk Defragmenter
+		Reorganizes the files and unused space on a computer’s hard disk so the operating systems can access data quickly and programs run faster. When an operating system stores data on a disk, it places the data in at the first available sector on the disk. It attempts to place data in sectors that are contiguous (next to each other), but it might not always be the case. While a contents of a file are scattered across two more more noncontiguous sectors, the file is fragmented.
+		Fragmentation slows down disk access and the overall performance of the entire computer. Defragmenting the disk (reorganizing is so the files are stored in contiguous sectors) solves the problem.
+
+	Backup and Restore Utilities
+		Allows users to copy or back up selected files or an entire hard disk to another storage medium such as:
+            * External Hard Disk
+            * Optical Disk
+            * USB Flash Drive or Tape
+		Durning the back-up process, the utility monitors progress and alerts you if it needs additional media (a hard disk for ex.). Many backup programs compress files during the backup process. By compressing the files, the backup program requires less storage space for the backup files than for the original files.
+		Because the files are already compressed, you typically cannot use backup files in their backed up form. If you do need to use it, a restore utility reverses the process and returns backed up files to their original form.
+
+	Screen Saver
+		Causes a display device’s screen to show a moving image or black screen if no keyboard or mouse activity occurs for a specifies time. Screen savers were originally developed to prevent a problem called ‘ghosting’, which the images could be etched permanently on a monitor’s screen. 
+		Screen savors are also important for security, business and entertainment purposes. To secure a computer, users configure their screen savor to require a password deactivate.
+
+	Personal Firewall
+		Detects and protects a personal computer from unauthorized intrusions. Personal firewalls constantly monitor all transmissions to and from a computer. When connected to the Internet, your computer is vulnerable to attacks from a hacker. Most operating systems include a personal firewall (though you would have to set it up manually).
+
+	Antivirus Programs
+		Computer Virus: a potentially damaging computer program that affects, or infects, a computer negatively by altering the way the computer works without the user’s knowledge or permission. Once the virus is in a computer, it can spread throughout and may damage your files and operating system.
+		To protect against Computer Viruses, users should install an antivirus program and update it often. An antivirus program protects a computer against viruses by identifying and removing and computer viruses found in memory, storage media or incoming files. Most antivirus protects against worms and Trojan horses.
+
+	File Compression
+		Shrinks the size of the file. It takes up less storage space than the original file. Compressing files frees up room on the storage media and improves system performance. 
+			Ex: Attaching a compressed file to an email reduces the time need for file transmission. Additionally, uploading and downloading compressed files to and from the Internet reduces the files transmission time.
+		Compressed files, often called Zipped Files, usually have a .zip extension when you receive or download a compressed file. When you want to access the zipped file, you must unzip it in order to view the original file.
+
+	Media Player
+		Allows you to view images and animation, listen to audio and watch video files on your computer. Some media players also include the ability to to organize media files, convert them to different formats connect to and buy media from an online media store, download podcasts (or vidcasts), burn audio CDs and transfer media to portable media players.
+
+Complete CompTIA A+ Guide to Hardware and Software (7th Edition) Chapter 16: Window Vista, 7, 8 and 10
+	Microsoft Management Console
+		Often called Computer Management Console, this system holds snap-ins (tools that are used to maintain a computer). The Computer Management Console allows a technical to manage shared folders and drives, start and stop services, look at performance logs and system alerts and access Device Manager to troubleshoot hardware issues.
+		The CMC is the mother load of technical tools for the IT technician. The three major tool categories are: System Tools, Storage and Services & Applications.
+ 
+	Managing Services and Applications
+		The Services and Applications section can contain a multitude of options, depending on the computer and what is loaded. Common Options include: Telephony, WMI Control, Services and Indexing Service. 
+			A Service is an application that can be started using this window or configured so that it starts when a computer boots.
+		If you double-click a service, you can use the Recovery tab to determine what happened when a service fails for the first, second or even third time. 
+
+	Overview of the Windows Boot Process
+		Windows can be booted using various different methods. The most common method is an Internal Hard Drive Partition. 
+			Important Vocab:
+                - System Volume: The active drive partition that has the files needed to load the operating system.
+                - Boot Volume: The partition or logical drive where the operating system files are located.
+                - Startup Files: Specific files that are needed in order to allow the computer to boot.
+                - Boot Partition: A type of partition that contains the operating system. Can be a part of the same partition as the system partition, which is the part of the hard drive that holds hardware-specific files.
+
+	Advanced Boot Options/Startup Settings Menu
+		When a Windows computer does not boot properly, you can use the Advanced Boot Options menu to try to solve the issue. Tools that troubleshoot Windows boot problems include: Last Known Good Configuration, Safe Mode, Windows Recovery Environment and Startup Repair.
+
+	System Configuration Utility (msconfig command)
+		Used to troubleshoot Windows startup problems by disabling startup programs and services one at a time or several at once. This reduces the chance of making typing errors, deleting files and other misfortunes that occur when technicians work from a command prompt. Only an administrator or a member of the Administrators group can use the System Configuration Utility.
+
+	Task Manager
+		Displays applications currently loaded into memory, processes currently running, processor usage and memory details. It is most commonly used to to kill (stop) programs that have quit responding. It is also a great way to get a graphical overview of how the system performs or which programs use a lot of memory. 
+
+Guiding Questions
+Pick one of the tools viable in the System Management Console. Do you think you would find it useful when doing your day-to-day computing tasks? Why or why not?
+	The Task Scheduler, I believe is the system I would find most useful when doing my day-to-day computing tasks because I am in control and aware of all applications running on my computer and aware of when they should be running.
+
+What is the usefulness of a tool like Windows Task Manager? Have you ever used this tool in the past and for what purposes?
+	The usefulness of the Windows Task Manager is so that I am aware of any and all applications running on my system and how much storage and memory they take up in my system. Additionally, if an application I have open isn’t running properly, I can use the Task Manager to force-quit the application and kill the error. I have used it several times for that reason.
