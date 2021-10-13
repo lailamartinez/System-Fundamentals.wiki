@@ -1,0 +1,37 @@
+Week 07 - Journal 07
+
+Complete CompTIA A+ Guide to Hardware and Software (7th Edition) Chapter 15: Basic Windows
+Basic Operating Systems Overview
+	Computers need software to operate. An Operating System (OS) is the software that coordinated the interaction between hardware and software applications, as well as interactions between a user and the computer.
+	An OS can be a Graphical User Interface (GUI) or command based interface, or both (which is the most common). An Operating System contains commands and functions both the user and computer understand.
+		Important Vocab:
+            * File: Electronic container that holds computer code or data.
+            * Folder: Holds files and can also contain other folders.
+
+Managing Windows Files and Folders
+	Technicians can create, delete and move files & Folders. It’s important to do these tasks quickly and without error, additionally to know what file or folder to work with, where the files/folders are located now and where you want the files/folders to be eventually.
+	Each drive (also optical drives, flash drives and any external drives) in a computer is represented by a drive letter follows by a colon.
+		Ex: First hard drive partition is represented by C:
+	All files are given extensions. It is placed at the end of the file name, is different depending on the file type and is separated by a period. 
+		Ex: Graphics2016.docx where Graphics2016 is the Name of the File and .docx is the Extension.
+	
+Introduction to Windows Control Panel Utilities
+	Control Panels (AKA Control Panel Applets) configure all aspects of Windows and can be accessed from the Start button menu. It can be viewed in two different ways:
+            * Older view: All Control Panels are shown as icons
+            * Newer view: Displays by category
+
+Editing the Windows Registry
+	Most changes to Windows are done through various Control Panels, but sometimes the only way to make a change is to fit the registry directory. For the 64-bit versions of Windows, the registry is divided into 32- and 64-keys.
+
+Backing Up Data
+	Having data backup is important. Most people store their data in the cloud (Google Drive, OneDrive, iCloud, DropBox or SugarSync).
+
+Recovering the Windows OS
+	When a Computer starts performing badly and the OS tools do not help, you may need to repair, replace or uninstall/reinstall the Operating System. The steps you have to take to recover the OS depends the environment of the computer and the measure that have been taken (or not taken) to back up the system. Some of the most common methods used to recover an Operating System are:
+        * Create a Windows Vista/7/10
+        * Optical Disks
+        * Hard Drive (do not store on the same hard drive as the operating system)
+        * Network Location
+        * System Image Recovery (when you boot the system from Windows 7/10)
+        * Windows Recovery Disk
+        * Recovery Partition, or Host Protected Area (HPA)
