@@ -1,0 +1,30 @@
+Week 08 Journal 08
+
+Essentials of Computer Organization and Architecture (5th Edition)
+Important Vocab
+    * Protocol - Signals exchanged between a sender and a receiver. Includes command signals (‘Printer reset’), status signals (‘Tape ready’) or data-passing signals (‘Here are the bytes you requested’).
+    * Handshake - The acknowledgement the receiver must give to the commands and data sent to it or indicate that it’s ready to receive data.
+    * Durable Storage - Storage medium that doesn’t rely on the continued supply of electric currents to retain data. Magnetic disks, magnetic tape and optical disks are examples of this type of durable storage.
+
+Section 7.4.1 - I/O Control Methods
+	There are a lot of differences in control methods and transmissions mode in various I/O Devices, because of that, it is hard to connect them directly to a system bus. To remedy that, dedicated I/O modules serve as interfaces between the CPU and it’s peripherals.
+	The modules perform many functions, including controlling device actions, buffering data, performing error detection and communication with the CPU.
+
+	Programmed I/O
+        - The simplest way for a CPU to communicate 
+Section 7.4.2 - Character I/O vs. Block I/O
+	
+Article - Difference between Serial and Parallel Transmission
+	by: GeeksforGeeks.org
+Serial Transmission
+	
+Parallel Transmission
+	
+Difference between Serial and Parallel Transmission
+	
+Guiding Questions
+Pick an I/O device (keyboard, scanner, USB Thumb drive, etc.). Describe what I/O control method would be best for the device, and whether it should use character or block  I/O.
+	
+
+Given the table in the article, give an example of an I/O scenario where serial transmission would be better than parallel transmission. Justify your answer.
+	
