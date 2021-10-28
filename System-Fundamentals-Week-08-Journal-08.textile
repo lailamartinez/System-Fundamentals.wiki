@@ -11,20 +11,62 @@ Section 7.4.1 - I/O Control Methods
 	The modules perform many functions, including controlling device actions, buffering data, performing error detection and communication with the CPU.
 
 	Programmed I/O
-        - The simplest way for a CPU to communicate 
+        - The simplest way for a CPU to communicate with an I/O device is through programmed I/O (sometimes called: polled I/O or Port I/O). The CPU constantly keeps an eye on (polls) a control register associated with each I/O port. Once the CPU polls the port and notices that the ‘data ready’ control bit is set: it resets the control bit, retrieves the byte and processes it according to instructions programmed for the particular port. When the processing is complete, the CPU resumes polling the control registers as previously stated.
+        - The benefit of this approach is there is control over the behavior of each device. By changing a few lines of code, you can adjust the number and types of devices in the system, also their polling priorities and intervals.
+        - Though there are some downsides. Because the CPU is continuously in the ‘busy wait’ loop before servicing an I/O to process.
+            - Another problem is that deciding how frequently to poll. Some devices might to be polled more than others.
+        - Because of these limitations, Programmed I/O is best used for special-purpose systems (like automated teller machines and embedded systems that control or monitor environmental events).
+
+	Interrupt Driven I/O
+        - The most common and efficient control method.
+        - The opposite of programmed I/O, the device tells the CPU when they want data to send. The CPU proceeds with other tasks in the system until a device requests a service, which interrupts the CPU to complete the task.
+        - In most interrupt-driven I/O implementations, the communication mostly takes place through an intermediary interrupt controller.
+        - Interrupt-driven I/O are similar to programmed I/O in regards to the service routines can be modified to accommodate hardware changes. 
+
+	Memory Mapped I/O
+        - I/O devices and main memory share the same address space. Meaning each I/O device has its own block of memory. Data is transferred to and from the memory address that is mapped to the device. 
+        - It simplifies the system design, making it easier to navigate and use.
+        - It is best used with smaller systems.
+
+	Direct Memory Access (DMA)
+        - When a system uses DMA, the CPU offloads the execution of tedious I/O instructions. To effect this transfer, the CPU provides the DMA controller with the location and number of the bytes to be transferred and the destination device or memory address.
+        - This process usually takes place through special I/O registers on the CPU. 
+        - This method is block oriented, interrupting the CPU only after completion (or failure) of transferring a group of bytes.
+
+	Channel I/O
+        - Traditionally used in mainframe computers (larger systems), it’s also becoming increasingly more common on file servers and storage networks.
+        - One or more I/O processors control various I/O pathways called channel paths.
+            - These channel paths for ‘slow devices’ such as terminals and printers can be combined (multiplexed), allowing management of several of the devices through only one controller.
+        - I/O channels are driven by small CPUs called I/O Processors (IOPs), optimized for I/O. Unlike DMA circuits, IOPs have the ability to execute programs that include arithmetic-logic and branching instructions.
+        - IOPs execute programs (called Channel Command Words,’ CCW’,) that are placed in main system memory by the host processor.
+        - Once the I/O program has been placed into memory, the host issues a start sub channel (SSCH) command, which informs the IOP of the location in memory where the program be found.
+        - After the IOP is done, completion information is put onto memory which interrupts the CPU.
+        - Channel I/O is a type of isolated I/O.
+
 Section 7.4.2 - Character I/O vs. Block I/O
-	
+    - Each key in a keyboard controls a small switch that closes a connection in the matrix of conductors that run horizontally and vertically beneath the keys. When a key is pressed, a scan code is processed by the keyboard circuitry. Then translates the code to a character.
+    - Magnetic disks and tapes store data in blocks. They’re managed in block I/O units. It lends itself to DMA or channel I/O processing. The blocks can be different sizes (depending on the hardware, software and the applications the system uses)
+    - Determining the right block size is important in the system to make sure the system is able to handle all information processed.
+
 Article - Difference between Serial and Parallel Transmission
 	by: GeeksforGeeks.org
 Serial Transmission
-	
+    - Data-bit flows from one computer to the another computer in a bi-direction.
+    - One bit is transferred at one clock pulse.
+    - Used for long distance
+    - The circuit used is simple.
+    - Cost efficient
+
 Parallel Transmission
-	
-Difference between Serial and Parallel Transmission
-	
+    - Many bits flow together simultaneously from one computer to another computer.
+    - It’s faster than serial transmission. 
+    - Typically used for short distance.
+    - Eight bits are transferred at a time, having a start and stop bit.
+    - The circuit is relatively complex.
+
 Guiding Questions
-Pick an I/O device (keyboard, scanner, USB Thumb drive, etc.). Describe what I/O control method would be best for the device, and whether it should use character or block  I/O.
-	
+Pick an I/O device (keyboard, scanner, USB Thumb drive, etc.). Describe what I/O control method would be best for the device, and whether it should use character or block I/O.
+	For a keyboard, the best control method would programmed I/O method would best for the device. It’s simple and not much memory power would be used to make it used efficiently. It would also be a character I/O type.
 
 Given the table in the article, give an example of an I/O scenario where serial transmission would be better than parallel transmission. Justify your answer.
-	
+	Serial Transmission would be better than a Parallel Transmission when you want to send and retrieve data from a long distance. It is also cost efficient, though it may take longer, serial transmission works a lot better in long distance than Parallel transmissions.
