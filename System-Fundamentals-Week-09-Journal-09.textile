@@ -1,22 +1,102 @@
 Week 09 Journal 09
 Complete CompTIA A+ Guide to Hardware and Software (7th Edition) Chapter 14: Networking
 Networking Overview
-- 
+- There are various types of networks that exist in the world around us. Some include: roads, highways, telephone electricity, cellular, air traffic and personal connections.
+- A network relating to computers is defined as: two or more devices that have the capability to communicate with one another and share resources. A network allows computer users to share files, communicate (via email), browse the Internet, share a printer, modem or scanner and access application and files.
+- Networks are divided in major categories based off of size and type of network.
+    - Personal Area Network (PAN): Personal devices: keyboard, mouse, TV, cell phone, laptop, desktop, mobile devices and pocket video games that communicate in close proximity through a wired or wireless network. Bluetooth is a prime example of PAN.
+    - Local Area Network (LAN): Group of devices that share resources in a single area like a: room, home or building. The most common type of LAN is Ethernet. LAN can be wired or wireless.
+    - Metropolitan Area Network (MAN): Connectivity between sites within the same city. MAN connects multiple LANs. It can wireless or use fiber-optic cable.
+    - Wide Area Network (WAN): Communication between LANs on a large geographic scale. Two remote locations that share connectivity between each other as part of the Company network is an example of WAN.
+    - Wireless LAN (WLAN): Access points and some wireless devices (see above). Can be short range.
+    - Wireless WAN (WWAN): Wireless connectivity for a larger geographic area using a mix of tech such as cellular and WiMAX.
+
 Network Topologies
-- 
+- The physical aspect topology (the way parts are integrated and arranged) in how a network is wired. There are many different kinds of topologies the most common ones are:
+    - Ethernet Star Topology
+    - Extended Star Topology
+    - Hierarchical Topology
+    - Ring Topology
+    - Bus Topology
+    - Mesh Topology
+- Ethernet is the most common form of LAN, which connects to a hub or switch. Both have two or more RJ-45 network jacks (standardized interface which often connects a computer to a LAN). 
+    - The hub is not as intelligent as a switch (the switch looks at each data frame as it comes through the switch, the hub doesn’t do that). 
+    - Hub: Allows multiple device connections. Broadcasts data out all ports except for the port that originally transmits the data.
+
 The OSI Model
-- 
+- The International Organization for Standardization (ISO) developed a model for network communications: Open Systems Interconnect (OSI).
+- The OSI model is a standard for information transfer across the network. The model sets several guidelines:
+    - How the transmission media is arranged and interconnected
+    - How network devices use different languages to communicate with each other
+    - How a network device contacts another network device
+    - How and when data gets transmitted across the network
+    - How data is sent to the correct device
+    - How is it known if the network data was received properly.
+- The OSI model divides networking intro different layers, it makes it easier to understand. By dividing the network into different layers, manufactures and IT professionals have an easier time identifying an issue and fixing it quickly and efficiently.
+- Most networks have 7 components 
+    1. Physical (Bottom)
+    2. Data Link
+    3. Network
+    4. Transport
+    5. Session
+    6. Presentation
+    7. Application (Top)
+- Each layer of the model (except physical, it’s the bottom of the stack) adds information to the data being sent across the network (sometimes called header). 
+        - Information from the Physical layer is called bits
+        - Information at the Link layer, use the term frame
+        - Information at the Network layer, use the term packet
+- Each layer provides a key component of the network:
+    - Application: Provides network services to any software application running on the network. Firewalls operate at this layer
+    - Presentation: Translates data from one character set to another
+    - Session: Manages the communication and synchronization between network devices
+    - Transport: Provides the mechanisms for how data is sent, such as reliability and error correction
+    - Network: Provides path selection between two networks. Routers are at the network layer and send data toward the destination network.
+    - Data Link: Encapsulates bits into frames. Provides error control. MAC address and Switches are in this layer
+    - Physical: Defines how bits are transferred and received. Defines the network media, connectors and voltage levels.
+
 The TCP/IP Model
-- 
+    - Network Protocol is a data communication language.
+    - Protocol Suite is a group of protocols designed to work together.
+    - Transmission Control Protocol/Internet Protocol (TCP/IP) is the protocol suite used in networks today.
+- The TCP/IP protocol suite consists of many protocols including:
+    - Transmission Control Protocol (TCP)
+    - Internet Protocol (IP)
+    - Dynamic Host Configuration Protocol. (DHCP)
+    - File Transfer Protocol (FTP)
+    - Hypertext Transfer Protocol (HTTP)
+    - and more…
+- The TCP/IP describes how information flows through the computer when the protocols are used. The suite only has four layers.
+    1. Application (Top): Format data specific for the purpose. The same as Application, Presentation and Session layers of the OSI model. Includes protocols: HTTP, Telnet, DNS, HTTPS, FTP, TFTP, TLS, SSL, POP, SNMP, IMAP, NNTP and SMTP.
+    2. Transport: Add port numbers in the header, so the computer can identify which application sends the data. When data is returned, the port number allows the computer to determine into which window on the screen to place the data. Protocols included: TCP and UDP.
+    3. Internet: IP adds a source and destination IP address to uniquely identify the source and destination network devices. The IP address is a unique 32 or 128-bit number assigned to the NIC (Network Interface Controller).
+    4. Network Access (Bottom): Called Linked Layer. Defines how to format the data for the type of network used. This layer would define the type of connector used and put the data onto the network, whether it be voltage levels for 1s and 0s on the copper cable or pulses of light for fiber.
+
 Network Addressing
-- 
+- Network Adapters normally have two types of addresses assigned:
+    - MAC address: unique 48-bit number that is burned into a chip located on a NIC and represented in hexadecimal.
+    - IP address: There are two types of IP addresses: 
+        - IPv4 (IP version 4) - most common used in LANs. A 32-bit number that is entered a NIC’s config parameters. This address is used when multiple networks are connected and when accessing the Internet. Shown in dotted decimal notation (ex: 192.168.10.4.)
+        - IPv6 (IP version 6): unique 128-bit hexadecimal format number. Used in corporate devices and by some Internet service providers. 
+- IPv4 addresses are grouped into five classes: A, B, C, D and E.
+    - A, B and C are used by network devices
+        - A (0 - 127)
+        - B (128 - 191)
+        - C (192 - 223)
+    - D are used for multicasting (sending traffic to a group of devices)
+    - E used for experimentation
+
 IP Addressing
-- 
+- An IP address is broken up into two parts:
+    - Network Number: portion of an IP address that represents which network the computer is on. All computers on the same network have the same network number.
+    - Host Number: represents the specific computer on the network. All computers on the same network have a unique host numbers or they could not communicate.
+- Subnet Mask (sometimes called mask) is a number that a computer uses to determine which part of the IP address represents the network and which portion represents the host. 
+
 Network Troubleshooting
-- 
+- It’s important to identify which device or system not working in order to fix the issue. There are multiple different commands you can use to identify the problem and fix the issue as quickly, efficiently and effectively as possible.
 
 Guiding Questions
 Suppose a colleague came to you and said that they could not connect to a website. How might you use some or all of the network tools from this chapter to diagnose the problem?
-	
+	I would check to see if the device is connected to the internet. Then check through the terminal to ping the IP and make sure everything the system/device is running correctly.
+
 How would you classify Champlain's network (for example, is it a PAN, LAN, or WAN)? Justify your answer.
-	
+	Champlain’s network is best classified as Local Area Network. All the computers/systems run at close proximity and within several buildings. It doesn’t have to reach far and everything is close by enough that the college shouldn’t need a more powerful/long range connection.
