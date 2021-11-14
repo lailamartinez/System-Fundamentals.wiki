@@ -1,0 +1,6 @@
+Lab #8a Exploring Network Tools (Tech Journal) - 
+Summary: To understand and use Windows Command Line for user benefit and network comprehension.
+
+Comments: To gain more knowledge and practice with Windows Command Line and its components. Stepping stool for understanding of other Command Lines and their use.
+
+Issues: None
