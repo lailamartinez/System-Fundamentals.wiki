@@ -1,0 +1,7 @@
+Lab #7 Accessibility Options (Tech Journal) - 
+
+Summary: Change and benefit from accessibility options offered by Windows.
+
+Comments: An imperative, yet useful, lab to demonstrate the various accessibility options offered by Windows for your benefit and use.
+
+Issues: None
