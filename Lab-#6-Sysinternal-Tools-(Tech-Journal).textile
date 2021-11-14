@@ -1,0 +1,6 @@
+Lab #6 Sysinternal Tools (Tech Journal) - 
+Summary: To understand how specific tools are used in Windows.
+
+Comments: A simple, yet informative, lab which introduces the user to the basic tools used in Windows. It was easy for me to read and understand and learn more about the system as a whole.
+
+Issues: None, straightforward and easily accessible.
