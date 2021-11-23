@@ -1,0 +1,24 @@
+Week 12 Journal 10
+Complete CompTIA A+ Guide to Hardware and Software (7th Edition) Chapter 18: Computer and Network Security
+Security Policy
+Physical Security
+Logical Security (skip BIOS/UEFI subsection)
+End-User Education
+	Security Threats and Vulnerabilities
+	Social Engineering
+	Phishing
+	Security Attacks
+Permissions
+	Share Permissions
+	NTFS Permissions
+Protecting the Operating System and Data
+	Introduction
+	Backup/Restore
+	Account Recovery Options
+
+Guiding Questions
+Why would a door lock be problematic to maintain for Skiff 100? Which three physical security controls would you recommend be implemented to protect Skiff 100 if the card access that you currently have was not an option?  Explain your response.
+	
+In your own words, define social engineering. Locate an online resource that discusses a social engineering attack. Provide a brief explanation on what happened and what was the impact.
+
+	
