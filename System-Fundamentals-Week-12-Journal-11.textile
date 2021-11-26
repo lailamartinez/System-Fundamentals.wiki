@@ -1,0 +1,74 @@
+Week 12 Journal 11
+CIA Triad Document
+Information Security Model
+	According to the System Security Professionals [NST 94], information security can be characterized in three dimensions (will be discussed further in later sections):
+        * Information Security Properties:
+            * Confidentiality, integrity and availability. These properties have different priorities based off of the mission of the organization/case.
+        * Information States:
+            * Information is not static (immovable). It exists in processing (RAM), storage (on a Disk) and transmission (on the wire). It must be safeguarded appropriately in each case.
+        * Security Measures:
+            * Organizations must apply security measures in order to effectively mitigate risk to their information assets. 
+Information Security Properties
+	The overall goal of information security is to sustain and defend three critical security properties of information: confidentiality, integrity and availability.
+		Confidentiality: assurance that information can be read and interpreted only by persons and procedures explicitly authorized to do so. To protect confidentiality involves implementing procedures and measures to prevent malicious and accidental disclosure of information to unauthorized readers.
+			Sensitive Information: Information that is considered confidential
+		Integrity: assurance that information remains intact, correct and authentic. Protecting involves preventing and detecting unauthorized creation, modification or destruction of information.
+		Availability: assurance that authorized users can access and work with information assets, resources and systems when needed, with sufficient response and performance. Protecting availability involves measures to sustain accessibility to information in spite of possible sources of interference, including system failures and deliberate attempts to obstruct availability.
+
+	Information States: Where in the information systems environment the information to be protected may be found: in processing, storage or transmission. At any given moment, information may be accessible in an information system’s local memory (processing), recorded on some form of physical media (storage) or in transit at it’s being delivered from one place to another within and between systems (transmission).
+
+Security and Discarded Data Media and Output
+	The proper disposal of confidential information is also CRITICAL. If media or other output (printed papers, slides, etc.) on which confidential information was written in not completely erased or destroyed, an unauthorized reader may be able to salvage the content from discarded materials (dumpster diving). Backup media (tapes, CD/DVD, etc.) needs to be treated with the same amount of care.
+
+Security Measures
+	Measures to implement and sustain information security involve policy and procedures, technology and the knowledge & abilities of system & network administrators/users.
+		Policy and Procedures: Information security policies define the organization’s rules and expectations regarding access, protection and accountability for information assets and resources. Procedures include methods for proper handling of sensitive information and instructions for what to do in the event of an information security incident.
+		Technology: Enforces information security policies, defends against information system vulnerabilities/threats and facilitate quick response when information security incidents occur. Appropriate technology has to be securely configured, deployed and maintained. Ex: firewalls, files system access controls, system and network monitoring tools, user authentication technologies.
+		System and Network Administrators and Users: Administrators and Users must understand their responsibilities for information security and execute appropriate procedures to sustain and improve the security of information plus be ready to act appropriately to safeguard information security.
+
+Information Security Model
+	Emphasized the need to sustain the confidentiality, integrity and availability of information assets and resources in every state that the information could be found in a networked information systems environment. It’s important to note the concept of storage includes any media on which information can be recorded, including printed output. Securing handling of output media containing sensitive information requires that it’s completely erased or destroyed before final disposal.
+
+Complete CompTIA A+ Guide to Hardware and Software (7th Edition) Chapter 18: Computer and Network Security
+Internet Security
+	Introduction
+    * No system should connect to the Internet without antivirus and anti-malware software installed.
+    * Pay attention to the security alerts provided by antivirus and anti-malware software, browser applications and the operating system.
+	Maleware Removal
+		Malware symptoms are various, some include: 
+            * Device running slow, crashes or locks
+            * Applications behave abnormally or not at all
+            * Missing files
+            * File attributes have changed
+            * Constant storage device activity
+            * Constant network activity (more than normal)
+            * Hijacked email (change the password as soon as you notice)
+            * Access denied messages; security messages
+                * Note: access denied messages are sometimes normal is a user account does not have administrative permissions to do a particular task.
+            * Renaming, removing or corrupting system files
+		
+	Digital Security Certificates
+		A digital certificate authenticates and secures information. The certification authority (CA) is the sender (the device or person who originated the communication). A digital certificate typically contains a public key (with that, a private key), sender information and the length of time the certificate is to be considered valid. Browsers sometimes present security messages related to certificates. Simple messages are along the lines depending on the browser:
+            * “The security certificate presented by this website was not issued by a trusted certificate authority.”
+            * “www.hacker.com uses an invalid security certificate. The certificate is not trusted because the issuer certificate is unknown.”
+            * “www.watchout.com uses an invalid security certificate. The certificate is not trusted because it is self-signed.”
+	Firewalls
+		If a computer is connected to the Internet, it should be connected behind a firewall. A firewall protected one or more computers from outside attacks. 
+		A firewall is similar to a building a moat (a deep wide ditch surrounding the castle) with a drawbridge around the castle. The castle is the inside network, the most with the drawbridge around a castle is the firewall, and all outside the castle are ‘attackers’. The drawbridge controls access to and from the castle.
+		A computer protected my a firewall still needs antivirus and anti-spyware applications for protection.
+	DMZ (Demilitarized Zone)
+		In corporate environments, a firewall can create a DMZ. Servers (web or applications) can reside in the DMZ. Customers can use a server without having to be let into the part of the network where the sensitive corporate data resides. A DMZ can also be created by having two firewalls, one connected to the route and the other connected to the internal corporate network. The setup would look like:
+			Internet | Firewall | DMZ | Firewall | Internal Corporate Network
+
+Wireless Network Security Overview 
+	Wireless access points (APs) are an integral part of a wireless LAN and normally mounted in the ceiling or on the wall where they are inconspicuous (in or above the ceiling tile in a special enclosure).
+
+Guiding Questions
+Why would you boot into Safe Mode to run an antivirus scan?
+	It’s good to boot into Safe Mode to run an antivirus scan because the safe mode allows the computer to fix most problems and the scan will allow for the computer to scan for viruses.
+
+What is the native antivirus tool for Windows? How does it compare to other antivirus products?
+	The native tool for Windows is the Windows Firewall. It compares to other antivirus products by being compatible and work well with other security softwares.
+
+What governs who you should contact in case of a malware infection in an organization?
+	In the case of what application found the malware infection. Whether it be the firewall, antivirus software. It’s good to either contact the company holding the antivirus software or the OS manufacture.
