@@ -1,24 +1,97 @@
 Week 12 Journal 10
 Complete CompTIA A+ Guide to Hardware and Software (7th Edition) Chapter 18: Computer and Network Security
 Security Policy
+Defined as: one or more documents that provide rules and guidelines related to computer and network security. Companies are encouraged (and in most cases: required) to have a security policy.
+	Noncompliant System: systems that do not meet security policy guidelines. Now they are considered to be the biggest threats to companies today.
+Common elements of a security policy are:
+        * Physical Access
+        * Antivirus
+        * Acceptable Use
+        * Password
+        * Email Usage
+        * Remote Access
+        * Emergency Procedures
+The best way to ensure the best possible security in a company is security training and awareness in employees and systems. Weak passwords and social engineering is the best way possible to make sure systems are secure and protected.
+
 Physical Security
-Logical Security (skip BIOS/UEFI subsection)
+Typical examples of physical security include:
+        * Door Locks
+        * Cipher Locks
+        * Keys
+        * Guards
+        * Fences
+However, regarding physical security in computer systems/servers, electronic key cards are the main source of physical security.
+	Tailgating: The practice of unauthorized person entering behind an authorized person. Prevention of tailgating (aka piggybacking) requires training and diligence by employees, especially for those who have special access to classified areas of servers/systems.
+Other commonly used electronic devices that provide physical security are:
+        * Smart Card
+        * Key Fob
+        * Raid Frequency ID (RFID)
+        * Security Token
+        * Rivest Shamir Adleman (RSA) Security Token
+        * Locked Doors
+        * ID Badge
+        * Entry Control Roster
+        * Trusted Platform Module (TPM)
+        * Computer Cage
+        * Cable Lock
+        * Mantrap
+        * Privacy Filter
+        * Password Security
+        * Tracking Module
+	
 End-User Education
+Educating users about ways to prevent security and issues is essential especially in a corporate environment.
 	Security Threats and Vulnerabilities
+		There are various and very dangerous threats and vulnerabilities existing. All doing bad or weird things to the system and it’s environment. Oftentimes referred to Malware (software code designed to damage a computer system, examples include: lockups, slowness, applications crash or won’t run or run incorrectly, operating system updates fail, etc.)
+		There are many different types of malware, but broken into subsections, the most notable are:
+            * Spyware
+            * Virus
+            * Worm
+            * Trojan
+            * Rootkit (used to gain Administrator access— Root in Linux —to the operating system)
+            * Ransomeware
+		Antivirus applications can be configured to run in manual mode (on demand) or as schedules scans. When encountering the process of dealing an infected computer, quarantine it (disconnect it from the network until virus free). 
+
 	Social Engineering
+		Technique used to trick people into giving information, including their own personal information or corporate knowledge. It just doesn’t relate to computers, but it can be done over the phone or through online/mail surveys. Having good security awareness helps prevent unintentional disclosures of information.
+
 	Phishing
+		Type of social engineering that attempts to get personal information which appears to be legitimate from companies. Most phishing attacks ask for Social Security numbers, bank information or corporate knowledge.
+			Spear Phishing: Variant of Phishing, targeted method which the attacker knows some information about you and uses that previous knowledge to gain more personal information out of you.
+
 	Security Attacks
+		Attacks that come from outside form within corporate network. Some include:
+            * Access
+            * Backdoor
+            * Botnet
+            * Brute Force
+            * Denial of Service (DoS)
+            * Distributed Denial of Service (DDoS)
+            * Man-in-the-Middle (MitM)
+            * Reconnaissance
+            * Replay
+            * Smurf
+            * Spoofing
+            * TCP/IP Hijacking
+            * Vulnerability Scanner
+            * Zero Day Attack
+            * Zombie
+		
 Permissions
+Permissions control what can and cannot be done on a system. It’s a good security measure to ensure who has certain access to what and how they are able to use it.
 	Share Permissions
+		You are able to share certain documents to others, but it’s important to note who you are sharing it with and how much access you are giving them (Viewing, Comments, Editing rights)
+
 	NTFS Permissions
+		Additionally with Share Permissions, it’s important to note who has access to documents/folders and what they are able to do with it.
+
 Protecting the Operating System and Data
-	Introduction
 	Backup/Restore
-	Account Recovery Options
+		It’s important to backup your data when possible to ensure your system is up-to-date and safe. It is a routine that must be established and practiced, in case if your system fails, you have a reliable source to not completely start at the beginning and have important files/folders saved.
 
 Guiding Questions
 Why would a door lock be problematic to maintain for Skiff 100? Which three physical security controls would you recommend be implemented to protect Skiff 100 if the card access that you currently have was not an option?  Explain your response.
-	
-In your own words, define social engineering. Locate an online resource that discusses a social engineering attack. Provide a brief explanation on what happened and what was the impact.
+	A door lock would be problematic because the school would have to maintain record of which students have the key, and if one key gets lost or stolen, the lock would then have to be changed and everyone would need a new key. It’s inefficient and very difficult to keep track of. 
 
-	
+In your own words, define social engineering. Locate an online resource that discusses a social engineering attack. Provide a brief explanation on what happened and what was the impact.
+	Social engineering is when someone or something use conversation or any other means to gain your personal information for their malicious means.
